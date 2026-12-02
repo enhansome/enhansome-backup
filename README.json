@@ -40,7 +40,7 @@
             "open_issues": 341,
             "owner": "gilbertchen",
             "repo": "duplicacy",
-            "stars": 5708,
+            "stars": 5710,
             "topics": []
           },
           "first_seen": "2026-08-28T12:58:10.490Z"
@@ -57,11 +57,11 @@
             "id": 35517126,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T10:45:33Z",
-            "open_issues": 191,
+            "last_commit": "2026-12-02T14:08:32Z",
+            "open_issues": 190,
             "owner": "borgbackup",
             "repo": "borg",
-            "stars": 13971,
+            "stars": 13980,
             "topics": [
               "backup",
               "borgbackup",
@@ -108,10 +108,10 @@
             "language": "Go",
             "license": "MPL-2.0",
             "last_commit": "2026-12-01T16:40:13Z",
-            "open_issues": 410,
+            "open_issues": 414,
             "owner": "syncthing",
             "repo": "syncthing",
-            "stars": 91123,
+            "stars": 91192,
             "topics": [
               "go",
               "p2p",
@@ -137,7 +137,7 @@
             "open_issues": 280,
             "owner": "digint",
             "repo": "btrbk",
-            "stars": 2187,
+            "stars": 2189,
             "topics": [
               "backup",
               "btrfs",
@@ -256,11 +256,11 @@
             "id": 22636263,
             "language": "C#",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T14:49:19Z",
-            "open_issues": 324,
+            "last_commit": "2026-12-02T22:32:06Z",
+            "open_issues": 332,
             "owner": "duplicati",
             "repo": "duplicati",
-            "stars": 15233,
+            "stars": 15235,
             "topics": [
               "backup",
               "c-sharp",
@@ -290,10 +290,10 @@
             "language": "C",
             "license": "NOASSERTION",
             "last_commit": "2026-12-01T07:02:33Z",
-            "open_issues": 263,
+            "open_issues": 265,
             "owner": "RsyncProject",
             "repo": "rsync",
-            "stars": 5393,
+            "stars": 5396,
             "topics": []
           },
           "first_seen": "2026-08-28T12:58:10.490Z"
@@ -432,11 +432,11 @@
             "id": 17803236,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-12-01T15:42:35Z",
-            "open_issues": 1411,
+            "last_commit": "2026-12-02T18:14:26Z",
+            "open_issues": 1417,
             "owner": "rclone",
             "repo": "rclone",
-            "stars": 61438,
+            "stars": 61478,
             "topics": [
               "azure-blob",
               "azure-blob-storage",
@@ -527,8 +527,8 @@
             "id": 1092825856,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-30T13:28:03Z",
-            "open_issues": 110,
+            "last_commit": "2026-12-02T17:41:33Z",
+            "open_issues": 109,
             "owner": "ATAC-Helicopter",
             "repo": "VaultSync",
             "stars": 52,
@@ -554,7 +554,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T17:31:18.612Z",
+    "last_updated": "2026-12-02T22:50:11.643Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of FOSS backup software",
